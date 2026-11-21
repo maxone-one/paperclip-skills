@@ -1,0 +1,6 @@
+{
+ "name": "hintergrundsicht",
+ "version": "0.1.0",
+ "description": "Seitenfenster mit den Hintergrundläufen genau dieses Projekts: Zweck, Start, Dauer, Status, Ergebnis",
+ "types": "./types/index.d.ts"
+}
